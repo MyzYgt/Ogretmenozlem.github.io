@@ -42,7 +42,7 @@ footer a{color:var(--sun);font-weight:600}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
 .hero h1{font-size:clamp(2.8rem,7vw,5.2rem);margin-bottom:22px}
 .role{font-weight:700;color:var(--coral);margin-bottom:14px;font-size:1.05rem}
-.lead{font-size:1.15rem;color:var(--ink2);max-width:34em}
+.lead{font-size:1.3rem;line-height:1.75;color:var(--ink2);max-width:34em}
 .quote{font-family:var(--serif);font-style:italic;font-size:1.3rem;margin:22px 0;padding-left:18px;border-left:5px solid var(--sun)}
 .stage{position:relative;aspect-ratio:1/1.1;max-width:430px;margin-left:auto;width:100%}
 .stage .step{position:absolute;bottom:0;width:34%;border-radius:18px 18px 0 0;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
@@ -53,6 +53,36 @@ footer a{color:var(--sun);font-weight:600}
 .photo{position:absolute;left:8%;right:8%;bottom:0;top:6%;border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--ink);border:8px solid var(--paper);z-index:2;display:grid;place-items:center}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .photo span{font-family:var(--serif);font-size:4.5rem;color:var(--sun)}
+
+/* Ana sayfa bölümleri */
+.sec{padding:60px 0}
+.sec h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:26px}
+.approach{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.approach h2{position:sticky;top:110px;margin:0}
+.prose p{font-size:1.12rem;line-height:1.8;margin-bottom:20px;max-width:36em}
+.aims{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.aim{background:var(--mint);border-radius:28px;padding:38px;font-family:var(--serif);font-size:1.3rem;line-height:1.45}
+.aim:nth-child(2){background:#fdf0cc}
+.goals{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;counter-reset:g}
+.goals li{position:relative;counter-increment:g;padding:16px 18px 16px 68px;background:#fff;border:1px solid #e3ede9;border-radius:20px;line-height:1.5;font-size:1.05rem}
+.goals li::before{content:counter(g);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:var(--c);display:grid;place-items:center;font-family:var(--serif);font-weight:700}
+.goals li:nth-child(4n+1){--c:var(--sky)}.goals li:nth-child(4n+2){--c:var(--sun)}.goals li:nth-child(4n+3){--c:#f4a79b}.goals li:nth-child(4n){--c:#b9e0d5}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:12px}
+.chips li{padding:12px 22px;border-radius:999px;font-weight:600;font-size:1.02rem;background:var(--c);transition:transform .2s}
+.chips li:hover{transform:translateY(-3px) rotate(-1deg)}
+.chips li:nth-child(4n+1){--c:#fdf0cc}.chips li:nth-child(4n+2){--c:#dcedf6}.chips li:nth-child(4n+3){--c:#fbdcd6}.chips li:nth-child(4n){--c:var(--mint)}
+.vision{background:var(--ink);color:#fff;border-radius:36px;padding:60px}
+.vision h2{color:var(--sun)}
+.vision p{font-family:var(--serif);font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.5;margin-bottom:20px;max-width:34em}
+.vision p:last-child{margin-bottom:0;color:#cfe0e5}
+.closing{padding-bottom:90px}
+.final{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.4;border-left:5px solid var(--coral);padding-left:22px;margin:30px 0 0;max-width:30em}
+@media(max-width:820px){
+  .approach,.aims,.goals{grid-template-columns:1fr}
+  .approach h2{position:static}
+  .vision{padding:38px 26px;border-radius:28px}
+  .sec{padding:44px 0}
+}
 
 /* İç sayfalar */
 .page{padding:70px 0 90px}
